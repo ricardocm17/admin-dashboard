@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Admin Dashboard</title>
+</head>
+<body>
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <div class="logo">
+                <img src="assets/icons/view-dashboard.svg" alt="" class="icon">
+                <h1>Dashboard</h1>
+            </div>
+
+            <nav class="nav-primary">
+                <ul>
+                    <li><a href="#"><img src="assets/icons/home.svg" alt="" class="icon">Home</a></li>
+                    <li><a href="#"><img src="assets/icons/card-account-details-outline.svg" alt="" class="icon">Profile</a></li>
+                    <li><a href="#"><img src="assets/icons/message-reply.svg" alt="" class="icon">Messages</a></li>
+                    <li><a href="#"><img src="assets/icons/clock-time-three.svg" alt="" class="icon">History</a></li>
+                    <li><a href="#"><img src="assets/icons/note-multiple.svg" alt="" class="icon">Tasks</a></li>
+                    <li><a href="#"><img src="assets/icons/account-group.svg" alt="" class="icon">Communities</a></li>
+                </ul>
+            </nav>
+
+            <nav class="nav-secondary">
+                <ul>
+                    <li><a href="#"><img src="assets/icons/cog-box.svg" alt="" class="icon">Settings</a></li>
+                    <li><a href="#"><img src="assets/icons/help-box.svg" alt="" class="icon">Support</a></li>
+                    <li><a href="#"><img src="assets/icons/shield-check.svg" alt="" class="icon">Privacy</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <header class="header">
+            <div class="header-top">
+                <div class="search-bar">
+                    <button type="submit" aria-label="Search">
+                        <img src="assets/icons/magnify.svg" alt="" class="icon">
+                    </button>
+                    <input type="search" placeholder="To look for...">
+                </div>
+                <div class="user-info-small">
+                    <button aria-label="Notifications">
+                        <img src="assets/icons/bell-ring-outline.svg" alt="" class="icon">
+                    </button>
+                    <img src="assets/images/morgan.png" alt="Avatar de Morgan Oakley" class="avatar-sm">
+                    <span>Morgan Oakley</span>
+                </div>
+            </div>
+
+            <div class="header-bottom">
+                <div class="user-greeting">
+                    <img src="assets/images/morgan.png" alt="Avatar de Morgan Oakley" class="avatar-lg">
+                    <div>
+                        <p>Hi there,</p>
+                        <h2>Morgan Oakley (@morgan)</h2>
+                    </div>
+                </div>
+                <div class="action-buttons">
+                    <button type="button">New</button>
+                    <button type="button">Upload</button>
+                    <button type="button">Share</button>
+                </div>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <section class="projects-section">
+                <h3>Your Projects</h3>
+                <div class="projects-grid">
+                    <article class="project-card">
+                        <h4>Super Cool Project</h4>
+                        <p>Sed tempus ut lacus ut scelerisque. Suspendisse sollicitudin nibh erat, id facilisis felis accumsan nec.</p>
+                        <div class="card_actions">
+                            <button aria-label="Favoritar"><img src="assets/icons/star-plus-outline.svg" alt="" class="icon"></button>
+                            <button aria-label="Visualizar"><img src="assets/icons/eye-plus-outline.svg" alt="" class="icon"></button>
+                            <button aria-label="Compartilhar"><img src="assets/icons/source-fork.svg" alt="" class="icon"></button>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <h4>Less Cool Project</h4>
+                        <p>Nullam condimentum ipsum ut lectus vehicula consectetur. Quisque sed dolor tincidunt, consectetur sapien et, facilisis dolor. Duis sem purus, dignissim ut sapien in, varius pellentesque lacus.</p>
+                        <div class="card_actions">
+                            <button aria-label="Favoritar"><img src="assets/icons/star-plus-outline.svg" alt="" class="icon"></button>
+                            <button aria-label="Visualizar"><img src="assets/icons/eye-plus-outline.svg" alt="" class="icon"></button>
+                            <button aria-label="Compartilhar"><img src="assets/icons/source-fork.svg" alt="" class="icon"></button>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <h4>Impossible App</h4>
+                        <p>In hac habitasse platea dictumst. Vivamus dictum rutrum arcu, a placerat velit sagittis id.</p>
+                        <div class="card_actions">
+                            <button aria-label="Favoritar"><img src="assets/icons/star-plus-outline.svg" alt="" class="icon"></button>
+                            <button aria-label="Visualizar"><img src="assets/icons/eye-plus-outline.svg" alt="" class="icon"></button>
+                            <button aria-label="Compartilhar"><img src="assets/icons/source-fork.svg" alt="" class="icon"></button>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <h4>Easy Peasy App</h4>
+                        <p>Etiam cursus eros ac efficitur fringilla. Vestibulum dignissim urna eget accumsan aliquam. Curabitur dignissim nisi in tortor commodo, ac bibendum magna tincidunt.</p>
+                        <div class="card_actions">
+                            <button aria-label="Favoritar"><img src="assets/icons/star-plus-outline.svg" alt="" class="icon"></button>
+                            <button aria-label="Visualizar"><img src="assets/icons/eye-plus-outline.svg" alt="" class="icon"></button>
+                            <button aria-label="Compartilhar"><img src="assets/icons/source-fork.svg" alt="" class="icon"></button>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <h4>Ad Blocker</h4>
+                        <p>Quisque eget rutrum nisl. Nam augue justo, cursus vitae metus vel, pharetra hendrerit felis. Aliquam sed malesuada eros.</p>
+                        <div class="card_actions">
+                            <button aria-label="Favoritar"><img src="assets/icons/star-plus-outline.svg" alt="" class="icon"></button>
+                            <button aria-label="Visualizar"><img src="assets/icons/eye-plus-outline.svg" alt="" class="icon"></button>
+                            <button aria-label="Compartilhar"><img src="assets/icons/source-fork.svg" alt="" class="icon"></button>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <h4>Money Maker</h4>
+                        <p>Praesent convallis, libero quis congue elementum, nunc ante faucibus sapien, ac scelerisque tortor purus sit amet ex. Pellentesque mollis nec sem vel aliquam.</p>
+                        <div class="card_actions">
+                            <button aria-label="Favoritar"><img src="assets/icons/star-plus-outline.svg" alt="" class="icon"></button>
+                            <button aria-label="Visualizar"><img src="assets/icons/eye-plus-outline.svg" alt="" class="icon"></button>
+                            <button aria-label="Compartilhar"><img src="assets/icons/source-fork.svg" alt="" class="icon"></button>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <div class="right-column">
+                <section class="announcements-section">
+                    <h3>Announcements</h3>
+                    <div class="card-box">
+                        <div class="announcement-item">
+                            <h5>Site Maintenance</h5>
+                            <p>Vestibulum condimentum tellus lacus, in accumsan elit maximus ac...</p>
+                        </div>
+                        <hr>
+                        <div class="announcement-item">
+                            <h5>Community Share Day</h5>
+                            <p>Nam vel lectus tincidunt, rutrum nulla eu, ornare libero...</p>
+                        </div>
+                        <hr>
+                        <div class="announcement-item">
+                            <h5>Updated Privacy Policy</h5>
+                            <p>Phasellus efficitur nisi eget elit consectetur...</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="trending-section">
+                    <h3>Trending</h3>
+                    <div class="card-box">
+                        <div class="trending-item">
+                            <img src="assets/images/tegan.png" alt="Avatar tegan" class="avatar-sm">
+                            <div>
+                                <p class="handle">@tegan</p>
+                                <p class="project-name">World Peace Builder</p>
+                            </div>
+                        </div>
+
+                        <div class="trending-item">
+                            <img src="assets/images/morgan.png" alt="Avatar morgan" class="avatar-sm">
+                            <div>
+                                <p class="handle">@morgan</p>
+                                <p class="project-name">Super Cool Project</p>
+                            </div>
+                        </div>
+
+                        <div class="trending-item">
+                            <img src="assets/images/kendall.png" alt="Avatar kendall" class="avatar-sm">
+                            <div>
+                                <p class="handle">@kendall</p>
+                                <p class="project-name">Life Changing App</p>
+                            </div>
+                        </div>
+
+                        <div class="trending-item">
+                            <img src="assets/images/alex.png" alt="Avatar alex" class="avatar-sm">
+                            <div>
+                                <p class="handle">@alex</p>
+                                <p class="project-name">No Traffic Maker</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
